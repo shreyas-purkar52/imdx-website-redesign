@@ -1,5 +1,5 @@
 /**
- * IMDX — India Mobility Data Exchange (Tecmotiv Solutions Pvt. Ltd.)
+ * IMDX: India Mobility Data Exchange (Tecmotiv Solutions Pvt. Ltd.)
  * Cinematic Redesign Interactive & Motion Controller
  * Combines GSAP + ScrollTrigger (bundled locally) with accessible vanilla JS fallbacks.
  */
@@ -315,7 +315,7 @@
     tech: {
       cat: "Platform · Digital & AI",
       title: "Technology Partners",
-      desc: "Deploy analytics, AI forecasting models, dashboards, and enterprise connectors atop the IMDX dataspace—or engineer custom dataspaces with Tecmotiv.",
+      desc: "Deploy analytics, AI forecasting models, dashboards, and enterprise connectors atop the IMDX dataspace, or engineer custom dataspaces with Tecmotiv.",
       role: "Intelligence & Platform Partner",
       apps: "Intelligence Layer · Custom Dataspace Builds"
     },
@@ -467,7 +467,7 @@
     identity: {
       tag: "01 · Trust Gate",
       title: "Verified Corporate Identity",
-      desc: "Tecmotiv Solutions confirms every enterprise and public agency before credentials are issued—keeping unverified actors outside the exchange boundary."
+      desc: "Tecmotiv Solutions confirms every enterprise and public agency before credentials are issued, keeping unverified actors outside the exchange boundary."
     },
     policy: {
       tag: "02 · Usage Rules Engine",
@@ -482,7 +482,7 @@
     catalogue: {
       tag: "04 · Private Discovery",
       title: "Restricted Member Catalogue",
-      desc: "Schema definitions and partner offers remain strictly behind member authentication—never exposed on the public web."
+      desc: "Schema definitions and partner offers remain strictly behind member authentication, never exposed on the public web."
     }
   };
 
@@ -510,7 +510,7 @@
   });
 
   /* ------------------------------------------------------------------------
-     7. How IMDX Works — Numbered Process Track
+     7. How IMDX Works: Numbered Process Track
      ------------------------------------------------------------------------ */
   var processWrap = $("#processTrackWrap");
   var processRailFill = $("#processRailFill");
@@ -655,7 +655,7 @@
     catalogue: {
       title: "Private Data Catalogue",
       status: "Members Only",
-      desc: "Verified members browse dataset definitions, semantic schemas, and active participant offers—strictly concealed from public search or unverified visitors.",
+      desc: "Verified members browse dataset definitions, semantic schemas, and active participant offers, strictly concealed from public search or unverified visitors.",
       rows: [
         ["Dataset Catalogue Definitions", "Private Member Access"],
         ["Catena-X Semantic Alignments", "Schema Registry"],
@@ -835,7 +835,7 @@
         submittedName +
         ". Validation passed (" +
         selectedInterest +
-        "). Frontend demonstration only—no backend is connected; please email info@tecmotivsolutions.com for live inquiries.";
+        "). Frontend demonstration only: no backend is connected; please email info@tecmotivsolutions.com for live inquiries.";
       contactForm.reset();
     });
   }

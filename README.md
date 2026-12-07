@@ -1,4 +1,4 @@
-# IMDX — India Mobility Data Exchange
+# IMDX: India Mobility Data Exchange
 
 Responsive, cinematic B2B and B2G landing page for **IMDX (India Mobility Data Exchange)**, built for **Tecmotiv Solutions Pvt. Ltd.** using HTML5, CSS3, Vanilla JavaScript, and locally bundled **GSAP + ScrollTrigger**.
 
@@ -39,7 +39,7 @@ Responsive, cinematic B2B and B2G landing page for **IMDX (India Mobility Data E
 9. **Trust, Governance & Core Benefits (`#benefits`)**:
    - Dedicated three-benefit layout (Trusted & Governed Sharing, Interoperability & Connected Systems, Data-Driven Collaboration) alongside five governance principles.
 10. **Membership Scope & FAQ (`#membership`, `#faq`)**:
-    - Tabbed Public vs. Members-Only Scope Explorer, 5-step membership overview, access policy modal (`members.tecmotivsolutions.com` notice—frontend only), and accessible FAQ accordion.
+    - Tabbed Public vs. Members-Only Scope Explorer, 5-step membership overview, access policy modal (`members.tecmotivsolutions.com` notice, frontend only), and accessible FAQ accordion.
 11. **Final CTA, Contact Validation & Footer (`#contact`)**:
     - Client-side form validation with dynamic CTA prefill (`data-prefill-interest`), direct Pune corporate details, and 5-column navigation footer.
 

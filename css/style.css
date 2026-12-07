@@ -1,5 +1,5 @@
 /* ==========================================================================
-   IMDX — India Mobility Data Exchange (Tecmotiv Solutions Pvt. Ltd.)
+   IMDX: India Mobility Data Exchange (Tecmotiv Solutions Pvt. Ltd.)
    Cinematic Redesign (Internest Realty + Ultra Red + Wafer Inspired)
    Palette: Deep Charcoal (#121413) · Graphite (#1A1C1B) · Warm White (#F6F6F2)
             Soft Grey (#EAECE8) · Industrial Green (#25332C) · Lime (#B7D83D)
@@ -575,7 +575,7 @@ h4 {
 }
 
 /* ==========================================================================
-   01. HERO — Full-Screen Cinematic Video Hero
+   01. HERO: Full-Screen Cinematic Video Hero
    ========================================================================== */
 .cinema-hero {
   position: relative;
@@ -817,7 +817,7 @@ h4 {
 }
 
 /* ==========================================================================
-   02. ABOUT IMDX — Editorial Split Layout
+   02. ABOUT IMDX: Editorial Split Layout
    ========================================================================== */
 .about-section {
   background-color: var(--white);
@@ -1056,7 +1056,7 @@ h4 {
 }
 
 /* ==========================================================================
-   04. FEATURED APPLICATIONS — Image-Led Carousel
+   04. FEATURED APPLICATIONS: Image-Led Carousel
    ========================================================================== */
 .applications-section {
   background-color: var(--white);
@@ -1336,7 +1336,7 @@ h4 {
 }
 
 /* ==========================================================================
-   06. HOW IMDX WORKS — 4-Stage Pipeline
+   06. HOW IMDX WORKS: 4-Stage Pipeline
    ========================================================================== */
 .how-section {
   background-color: var(--white);
@@ -1696,7 +1696,7 @@ h4 {
 }
 
 /* ==========================================================================
-   10. MEMBERSHIP — Boundary & Process
+   10. MEMBERSHIP: Boundary & Process
    ========================================================================== */
 .membership-section {
   background-color: var(--warm-white);
