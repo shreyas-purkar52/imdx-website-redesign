@@ -1,0 +1,1204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IMDX — India Mobility Data Exchange | Tecmotiv Solutions Pvt. Ltd.</title>
+  <meta name="description" content="India's mobility ecosystem. Connected through data. IMDX by Tecmotiv Solutions Pvt. Ltd. builds a trusted foundation for collaboration, interoperability, and intelligent mobility.">
+  <script>
+    (function () {
+      if (!window.matchMedia || !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        document.documentElement.classList.add("motion-ready");
+      }
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- =======================================================================
+       NAVIGATION (Transparent over Video Hero -> Clean Solid Header on Scroll)
+       ======================================================================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand-lockup" href="#overview" aria-label="IMDX — India Mobility Data Exchange">
+        <svg class="brand-mark-svg" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="24" height="24" rx="5" fill="#121413" stroke="rgba(246,246,242,0.28)" stroke-width="1.2"/>
+          <path d="M8 14H20M14 8V20" stroke="#F6F6F2" stroke-width="2"/>
+          <rect x="17" y="17" width="4.5" height="4.5" rx="1" fill="#B7D83D"/>
+        </svg>
+        <span class="brand-text">IMDX<span class="lime-dot">.</span></span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a class="is-current" href="#overview">Overview</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#applications">Applications</a></li>
+          <li><a href="#ecosystem">Ecosystem</a></li>
+          <li><a href="#membership">Membership</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-nav-cta" href="#contact" data-prefill-interest="IMDX Membership">
+          <span>Become a Member</span>
+          <span class="btn-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="mobileDrawer"
+        aria-label="Open navigation menu"
+      >
+        <span class="menu-bars" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <div class="container mobile-drawer-inner">
+        <nav class="mobile-drawer-links" aria-label="Mobile navigation">
+          <a href="#overview">Overview</a>
+          <a href="#about">About</a>
+          <a href="#ecosystem">Ecosystem</a>
+          <a href="#applications">Applications</a>
+          <a href="#how-it-works">How It Works</a>
+          <a href="#membership">Membership</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="mobile-drawer-meta">
+          <span>EU Battery Reg. (EU) 2023/1542 · 18 Feb 2027</span>
+          <a class="btn btn-lime" href="#contact" data-prefill-interest="IMDX Membership">
+            <span>Become a Member</span>
+            <span class="btn-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =====================================================================
+         01. HERO — Full-Screen Cinematic Video Hero (Internest-Inspired)
+         ===================================================================== -->
+    <section class="cinema-hero" id="overview" aria-labelledby="hero-heading">
+      <div class="hero-media-layer" id="heroMediaLayer">
+        <!-- Poster & Reduced-Motion / Offline Fallback Image -->
+        <img
+          class="hero-poster-img"
+          src="assets/images/hero-mobility-factory.jpg"
+          alt="Robotic automotive assembly arms positioning a bare metallic vehicle chassis inside a manufacturing facility"
+          width="1840"
+          height="1228"
+        >
+        <!-- HTML5 Looping Ambient Video -->
+        <video
+          class="hero-video"
+          id="heroVideo"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+          poster="assets/images/hero-mobility-factory.jpg"
+          aria-hidden="true"
+        >
+          <source src="assets/videos/imdx-hero-mobility.mp4" type="video/mp4">
+        </video>
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-stage-content">
+        <div class="hero-top-meta">
+          <span class="cinema-eyebrow">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            India Mobility Data Exchange · By Tecmotiv Solutions
+          </span>
+          <a class="hero-deadline-pill" href="#applications" data-focus-app="0">
+            <span>EU 2023/1542 Readiness</span>
+            <strong>18 Feb 2027</strong>
+          </a>
+        </div>
+
+        <div class="hero-center-editorial">
+          <h1 class="hero-title" id="hero-heading">
+            <span class="title-line"><span class="line-inner">India’s mobility ecosystem.</span></span>
+            <span class="title-line"><span class="line-inner"><strong>Connected through data.</strong></span></span>
+          </h1>
+          <p class="hero-lead">
+            Building a trusted foundation for collaboration, interoperability and intelligent mobility.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-lime" href="#about">
+              <span>Explore IMDX</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="btn btn-outline-hero" href="#contact" data-prefill-interest="IMDX Membership">
+              <span>Become a Member</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-bottom-bar">
+          <a class="scroll-indicator" href="#about" aria-label="Scroll down to About IMDX">
+            <span class="scroll-mouse" aria-hidden="true"><span class="scroll-wheel"></span></span>
+            <span>Scroll to explore</span>
+          </a>
+
+          <div class="hero-media-note" id="heroMediaStatus" aria-live="polite">
+            <span class="mono-label">Visual</span>
+            <span id="heroMediaModeText">Automotive Manufacturing · Loop</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         02. ABOUT IMDX — Editorial Split Layout
+         ===================================================================== -->
+    <section class="about-section" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="about-copy" data-gs="reveal">
+          <span class="section-eyebrow">About IMDX</span>
+          <h2 class="section-headline" id="about-heading">
+            Mobility data should move <strong>as freely as mobility itself.</strong>
+          </h2>
+          <p class="body-large">
+            India’s automotive, battery, energy, and municipal transit systems generate vast operational intelligence, yet most of it remains locked inside isolated enterprise and civic silos.
+          </p>
+          <p class="body-copy">
+            <strong>IMDX — India Mobility Data Exchange</strong>, designed, built, and operated by <strong>Tecmotiv Solutions Pvt. Ltd.</strong>, provides a neutral, members-only exchange where verified participants share governed datasets on their own terms—backed by identity verification, enforceable usage policies, and approved connectors.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar-item">
+              <span>01 · Sovereignty</span>
+              <strong>Owner-defined rules without exposing raw IP</strong>
+            </div>
+            <div class="pillar-item">
+              <span>02 · Standards</span>
+              <strong>Open standards &amp; Catena-X aligned semantic models</strong>
+            </div>
+          </div>
+
+          <div class="about-cta-row">
+            <a class="btn btn-dark" href="#how-it-works">
+              <span>See How It Works</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+        <figure class="about-media" data-gs="mask">
+          <div class="about-image-frame">
+            <img
+              src="assets/images/app-transport-planning.jpg"
+              alt="Modern metropolitan rapid transit rail station with architectural steel canopy and arriving train"
+              width="896"
+              height="1200"
+              loading="lazy"
+            >
+            <div class="media-caption-bar">
+              <span>Connected Urban &amp; Industrial Mobility</span>
+              <span>Usage Rules Enforced at Connector</span>
+            </div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         03. INDIA'S MOBILITY ECOSYSTEM — Interactive India SVG Network
+         ===================================================================== -->
+    <section class="ecosystem-section" id="ecosystem" aria-labelledby="eco-heading">
+      <div class="container">
+        <div class="section-header-split" data-gs="reveal">
+          <div>
+            <span class="section-eyebrow">India’s Mobility Ecosystem</span>
+            <h2 class="section-headline" id="eco-heading">
+              Seven stakeholder groups. <strong>One governed exchange.</strong>
+            </h2>
+          </div>
+          <p class="body-copy">
+            Select any participant group across India’s mobility landscape to inspect how approved connectors bridge industrial and urban datasets while keeping data owners in control.
+          </p>
+        </div>
+
+        <div class="eco-stage" data-gs="reveal">
+          <div class="eco-detail-column">
+            <div class="eco-spotlight-card" aria-live="polite">
+              <div class="eco-spotlight-head">
+                <span class="mono-pill" id="ecoCategory">B2B · Manufacturing</span>
+                <span class="mono-note">Conceptual Role</span>
+              </div>
+              <h3 id="ecoTitle">Automotive Manufacturers</h3>
+              <p id="ecoDesc">
+                Coordinate supplier sustainability disclosures, component quality records, and cross-tier supply visibility with verified ecosystem partners under owner-defined contracts.
+              </p>
+
+              <dl class="eco-specs">
+                <div>
+                  <dt>Exchange Role</dt>
+                  <dd id="ecoRole">Data Consumer &amp; Provider</dd>
+                </div>
+                <div>
+                  <dt>Supported Applications</dt>
+                  <dd id="ecoApps">Battery Passport · Supply Chain Analytics</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="eco-participant-pills" role="group" aria-label="Select mobility participant group">
+              <button class="eco-pill is-active" type="button" data-eco="oems" aria-pressed="true">Automotive Manufacturers</button>
+              <button class="eco-pill" type="button" data-eco="suppliers" aria-pressed="false">Suppliers</button>
+              <button class="eco-pill" type="button" data-eco="battery" aria-pressed="false">Battery Ecosystem</button>
+              <button class="eco-pill" type="button" data-eco="operators" aria-pressed="false">Mobility Operators</button>
+              <button class="eco-pill" type="button" data-eco="government" aria-pressed="false">Government &amp; Public</button>
+              <button class="eco-pill" type="button" data-eco="tech" aria-pressed="false">Technology Partners</button>
+              <button class="eco-pill" type="button" data-eco="planners" aria-pressed="false">Urban Planners</button>
+            </div>
+          </div>
+
+          <div class="eco-map-pane">
+            <div class="eco-map-topbar">
+              <span class="mono-label">India Mobility Corridor Architecture</span>
+              <span class="mono-label">Click Node to Trace Connection</span>
+            </div>
+
+            <svg class="india-eco-svg" viewBox="0 0 640 480" role="img" aria-label="Original SVG illustration of India's mobility ecosystem connecting seven participant roles through IMDX">
+              <!-- Stylized Architectural Silhouette of India (Abstract Geometric Reference) -->
+              <path
+                class="india-silhouette"
+                d="M272 44 L318 42 L346 72 L338 106 L372 126 L422 142 L456 172 L428 214 L394 218 L398 258 L358 308 L322 362 L292 436 L266 430 L246 368 L224 304 L182 262 L152 214 L188 186 L176 154 L218 122 L252 84 Z"
+                fill="#E3E6E0"
+                stroke="#C7CCC4"
+                stroke-width="1.5"
+              />
+
+              <!-- Subtle Latitude / Grid Lines -->
+              <g stroke="rgba(18,20,19,0.06)" stroke-width="1">
+                <line x1="60" y1="140" x2="580" y2="140"/>
+                <line x1="60" y1="240" x2="580" y2="240"/>
+                <line x1="60" y1="340" x2="580" y2="340"/>
+              </g>
+
+              <!-- Curved Connector Spokes to IMDX Core (310, 238) -->
+              <g class="india-spokes">
+                <path class="eco-flow-path is-active" data-flow="oems" d="M132 104 Q220 130 310 238"/>
+                <path class="eco-flow-path" data-flow="suppliers" d="M108 206 Q210 218 310 238"/>
+                <path class="eco-flow-path" data-flow="battery" d="M118 316 Q215 292 310 238"/>
+                <path class="eco-flow-path" data-flow="operators" d="M220 412 Q265 335 310 238"/>
+                <path class="eco-flow-path" data-flow="government" d="M472 96 Q388 148 310 238"/>
+                <path class="eco-flow-path" data-flow="tech" d="M518 232 Q418 228 310 238"/>
+                <path class="eco-flow-path" data-flow="planners" d="M466 374 Q388 316 310 238"/>
+              </g>
+
+              <!-- Central IMDX Core Hub -->
+              <g class="india-core-hub">
+                <circle cx="310" cy="238" r="50" fill="#121413" stroke="#B7D83D" stroke-width="2"/>
+                <circle cx="310" cy="238" r="62" fill="none" stroke="rgba(18,20,19,0.18)" stroke-dasharray="4 4"/>
+                <text x="310" y="233" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="16" font-weight="800">IMDX</text>
+                <text x="310" y="251" text-anchor="middle" fill="#B7D83D" font-family="IBM Plex Mono, monospace" font-size="8.5">TRUST GATE</text>
+              </g>
+
+              <!-- 7 Selectable Participant Nodes -->
+              <g class="eco-svg-node is-active" data-eco="oems" tabindex="0" role="button" aria-label="Automotive Manufacturers">
+                <circle cx="132" cy="104" r="7" fill="#B7D83D" stroke="#121413" stroke-width="2"/>
+                <rect x="34" y="64" width="166" height="30" rx="15" fill="#121413"/>
+                <text x="117" y="83" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="11" font-weight="600">Automotive OEMs</text>
+              </g>
+
+              <g class="eco-svg-node" data-eco="suppliers" tabindex="0" role="button" aria-label="Suppliers">
+                <circle cx="108" cy="206" r="6" fill="#FFFFFF" stroke="#121413" stroke-width="2"/>
+                <rect x="22" y="168" width="142" height="28" rx="14" fill="#FFFFFF" stroke="#C7CCC4"/>
+                <text x="93" y="186" text-anchor="middle" fill="#121413" font-family="Inter, sans-serif" font-size="11" font-weight="600">Suppliers</text>
+              </g>
+
+              <g class="eco-svg-node" data-eco="battery" tabindex="0" role="button" aria-label="Battery Ecosystem">
+                <circle cx="118" cy="316" r="6" fill="#FFFFFF" stroke="#121413" stroke-width="2"/>
+                <rect x="26" y="330" width="158" height="28" rx="14" fill="#FFFFFF" stroke="#C7CCC4"/>
+                <text x="105" y="348" text-anchor="middle" fill="#121413" font-family="Inter, sans-serif" font-size="11" font-weight="600">Battery Ecosystem</text>
+              </g>
+
+              <g class="eco-svg-node" data-eco="operators" tabindex="0" role="button" aria-label="Mobility Operators">
+                <circle cx="220" cy="412" r="6" fill="#FFFFFF" stroke="#121413" stroke-width="2"/>
+                <rect x="142" y="426" width="156" height="28" rx="14" fill="#FFFFFF" stroke="#C7CCC4"/>
+                <text x="220" y="444" text-anchor="middle" fill="#121413" font-family="Inter, sans-serif" font-size="11" font-weight="600">Mobility Operators</text>
+              </g>
+
+              <g class="eco-svg-node" data-eco="government" tabindex="0" role="button" aria-label="Government and Public Organisations">
+                <circle cx="472" cy="96" r="6" fill="#FFFFFF" stroke="#121413" stroke-width="2"/>
+                <rect x="394" y="56" width="174" height="28" rx="14" fill="#FFFFFF" stroke="#C7CCC4"/>
+                <text x="481" y="74" text-anchor="middle" fill="#121413" font-family="Inter, sans-serif" font-size="11" font-weight="600">Government &amp; Public</text>
+              </g>
+
+              <g class="eco-svg-node" data-eco="tech" tabindex="0" role="button" aria-label="Technology Partners">
+                <circle cx="518" cy="232" r="6" fill="#FFFFFF" stroke="#121413" stroke-width="2"/>
+                <rect x="444" y="192" width="170" height="28" rx="14" fill="#FFFFFF" stroke="#C7CCC4"/>
+                <text x="529" y="210" text-anchor="middle" fill="#121413" font-family="Inter, sans-serif" font-size="11" font-weight="600">Technology Partners</text>
+              </g>
+
+              <g class="eco-svg-node" data-eco="planners" tabindex="0" role="button" aria-label="Urban Planners">
+                <circle cx="466" cy="374" r="6" fill="#FFFFFF" stroke="#121413" stroke-width="2"/>
+                <rect x="398" y="390" width="146" height="28" rx="14" fill="#FFFFFF" stroke="#C7CCC4"/>
+                <text x="471" y="408" text-anchor="middle" fill="#121413" font-family="Inter, sans-serif" font-size="11" font-weight="600">Urban Planners</text>
+              </g>
+            </svg>
+
+            <p class="eco-disclaimer">
+              Illustrative stakeholder architecture. Nodes depict role categories within IMDX—not customer headquarters or membership volume.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         04. FEATURED APPLICATIONS — Image-Led Interactive Carousel
+         ===================================================================== -->
+    <section class="applications-section" id="applications" aria-labelledby="apps-heading">
+      <div class="container">
+        <div class="carousel-topbar" data-gs="reveal">
+          <div>
+            <span class="section-eyebrow">Featured Applications</span>
+            <h2 class="section-headline" id="apps-heading">
+              Practical deployments <strong>built on shared trust.</strong>
+            </h2>
+          </div>
+
+          <div class="carousel-controls">
+            <div class="carousel-counter" aria-live="polite">
+              <strong id="appSlideNum">01</strong> / <span>03</span>
+            </div>
+            <button class="circle-nav-btn" id="appPrevBtn" type="button" aria-label="Previous application">←</button>
+            <button class="circle-nav-btn" id="appNextBtn" type="button" aria-label="Next application">→</button>
+          </div>
+        </div>
+
+        <div class="app-selector-row" role="tablist" aria-label="Featured Applications">
+          <button class="app-pill-tab" role="tab" id="appTab0" aria-selected="true" data-app-index="0">01 · Battery Passport</button>
+          <button class="app-pill-tab" role="tab" id="appTab1" aria-selected="false" data-app-index="1">02 · Urban Planning</button>
+          <button class="app-pill-tab" role="tab" id="appTab2" aria-selected="false" data-app-index="2">03 · Urban Transport Planning</button>
+        </div>
+
+        <div class="carousel-viewport" id="appCarouselViewport" data-gs="mask">
+          <article class="app-slide is-active" id="appSlide0" role="tabpanel" aria-labelledby="appTab0">
+            <figure class="app-slide-media">
+              <img
+                src="assets/images/app-battery-passport.jpg"
+                alt="Electric vehicle battery pack modules and high-voltage busbar architecture"
+                width="1920"
+                height="2560"
+                loading="lazy"
+              >
+            </figure>
+            <div class="app-slide-body">
+              <div class="app-meta-header">
+                <span class="mono-pill on-dark">Application 01</span>
+                <span class="eu-countdown-tag"><strong id="euDeadlineDays">73</strong> days to 18 Feb 2027 (EU 2023/1542)</span>
+              </div>
+              <h3>Battery Passport</h3>
+              <p>
+                Prepare Indian battery and automotive supply chains for Regulation (EU) 2023/1542. Align required traceability disclosures with Catena-X semantic models while retaining full control over proprietary manufacturing IP.
+              </p>
+              <ul class="app-details-list">
+                <li><strong>Coverage:</strong> EV, industrial (&gt;2 kWh), and light means of transport batteries</li>
+                <li><strong>Governance:</strong> Traceability verified at bilateral connector boundaries</li>
+                <li><strong>Readiness:</strong> Identify required fields ahead of the 2027 mandate</li>
+              </ul>
+              <div>
+                <a class="btn btn-lime" href="#contact" data-prefill-interest="Battery Passport Readiness">
+                  <span>Explore Battery Passport</span>
+                  <span class="btn-arrow" aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="app-slide" id="appSlide1" role="tabpanel" aria-labelledby="appTab1" hidden>
+            <figure class="app-slide-media">
+              <img
+                src="assets/images/app-urban-planning.jpg"
+                alt="Elevated view of an urban electric vehicle charging plaza and solar canopy infrastructure"
+                width="1376"
+                height="768"
+                loading="lazy"
+              >
+            </figure>
+            <div class="app-slide-body">
+              <div class="app-meta-header">
+                <span class="mono-pill on-dark">Application 02</span>
+                <span class="mono-label on-dark">Cross-Domain Civic Planning</span>
+              </div>
+              <h3>Urban Planning</h3>
+              <p>
+                Evaluate infrastructure investments—including EV charging site feasibility—by uniting land use parcels, road infrastructure, grid capacity, and mobility demand on one governed dataspace before budgets are committed.
+              </p>
+              <ul class="app-details-list">
+                <li><strong>Inputs:</strong> Land zoning, physical infrastructure, energy headroom, travel demand</li>
+                <li><strong>Outcome:</strong> Evidence-backed EV charging and civic corridor placement</li>
+                <li><strong>Stakeholders:</strong> Utilities, charging operators, and municipal authorities</li>
+              </ul>
+              <div>
+                <a class="btn btn-lime" href="#contact" data-prefill-interest="Urban &amp; Transport Planning">
+                  <span>Explore Urban Planning</span>
+                  <span class="btn-arrow" aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="app-slide" id="appSlide2" role="tabpanel" aria-labelledby="appTab2" hidden>
+            <figure class="app-slide-media">
+              <img
+                src="assets/images/app-transport-planning.jpg"
+                alt="Modern rapid transit rail station with architectural steel canopy and arriving train"
+                width="896"
+                height="1200"
+                loading="lazy"
+              >
+            </figure>
+            <div class="app-slide-body">
+              <div class="app-meta-header">
+                <span class="mono-pill on-dark">Application 03</span>
+                <span class="mono-label on-dark">Public Transit &amp; Corridors</span>
+              </div>
+              <h3>Urban Transport Planning</h3>
+              <p>
+                Integrate public transit schedules, traffic flows, shared mobility, and commercial fleet operations to unlock coordinated route planning, congestion diagnostics, and agency performance dashboards.
+              </p>
+              <ul class="app-details-list">
+                <li><strong>Signals:</strong> Transit ridership, corridor flow, shared fleet, logistics movement</li>
+                <li><strong>Decisions:</strong> Route optimisation, bottleneck detection, reporting dashboards</li>
+                <li><strong>Privacy:</strong> Shared only under approved public-private agreements</li>
+              </ul>
+              <div>
+                <a class="btn btn-lime" href="#contact" data-prefill-interest="Urban &amp; Transport Planning">
+                  <span>Explore Transport Planning</span>
+                  <span class="btn-arrow" aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         05. CONNECTED MOBILITY EXPERIENCE — Interactive Hotspots Canvas
+         ===================================================================== -->
+    <section class="experience-section" id="connected-experience" aria-labelledby="exp-heading">
+      <div class="container">
+        <div class="section-header-split" data-gs="reveal">
+          <div>
+            <span class="section-eyebrow">Connected Mobility Experience</span>
+            <h2 class="section-headline" id="exp-heading">
+              Direct exchange between systems. <strong>Zero public catalogue exposure.</strong>
+            </h2>
+          </div>
+          <p class="body-copy">
+            Select any architectural point on the logistics hub below to inspect how IMDX enforces trust, policies, and connectors across partner infrastructure.
+          </p>
+        </div>
+
+        <div class="cinema-canvas-wrap" data-gs="mask">
+          <img
+            class="cinema-canvas-img"
+            src="assets/images/ecosystem-logistics.jpg"
+            alt="Electric commercial fleet vehicles aligned at an industrial distribution hub"
+            width="1376"
+            height="768"
+            loading="lazy"
+          >
+          <div class="cinema-canvas-scrim" aria-hidden="true"></div>
+
+          <!-- Interactive Hotspot Buttons (Hidden coords handled cleanly across viewports) -->
+          <div class="hotspot-layer" role="group" aria-label="Interactive architecture points">
+            <button class="hotspot-pin is-active" type="button" data-hotspot="identity" style="left: 22%; top: 34%;" aria-label="Inspect Verified Identity" aria-pressed="true">
+              <span>01</span>
+            </button>
+            <button class="hotspot-pin" type="button" data-hotspot="policy" style="left: 44%; top: 58%;" aria-label="Inspect Usage Rules Engine" aria-pressed="false">
+              <span>02</span>
+            </button>
+            <button class="hotspot-pin" type="button" data-hotspot="connector" style="left: 66%; top: 44%;" aria-label="Inspect Approved Connectors" aria-pressed="false">
+              <span>03</span>
+            </button>
+            <button class="hotspot-pin" type="button" data-hotspot="catalogue" style="left: 78%; top: 26%;" aria-label="Inspect Private Catalogue" aria-pressed="false">
+              <span>04</span>
+            </button>
+          </div>
+
+          <aside class="hotspot-card" aria-live="polite">
+            <div class="hotspot-card-head">
+              <span class="mono-pill on-dark" id="hotspotTag">01 · Trust Gate</span>
+              <span class="mono-label on-dark">Architecture Point</span>
+            </div>
+            <h3 id="hotspotTitle">Verified Corporate Identity</h3>
+            <p id="hotspotDesc">
+              Tecmotiv Solutions confirms every enterprise and public agency before credentials are issued—keeping unverified actors outside the exchange boundary.
+            </p>
+            <div class="hotspot-switcher-mobile" role="group" aria-label="Select architecture point">
+              <button class="hs-mini-btn is-active" type="button" data-hotspot="identity">01 Identity</button>
+              <button class="hs-mini-btn" type="button" data-hotspot="policy">02 Policy</button>
+              <button class="hs-mini-btn" type="button" data-hotspot="connector">03 Connector</button>
+              <button class="hs-mini-btn" type="button" data-hotspot="catalogue">04 Catalogue</button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         06. HOW IMDX WORKS — 4-Stage Numbered Pipeline
+         ===================================================================== -->
+    <section class="how-section" id="how-it-works" aria-labelledby="how-heading">
+      <div class="container">
+        <div class="section-header-split" data-gs="reveal">
+          <div>
+            <span class="section-eyebrow">How IMDX Works</span>
+            <h2 class="section-headline" id="how-heading">
+              Four steps from application <strong>to governed exchange.</strong>
+            </h2>
+          </div>
+          <p class="body-copy">
+            Participation follows a clear, verified progression so both data providers and consumers operate with contractual and technical certainty.
+          </p>
+        </div>
+
+        <div class="process-track-wrap" id="processTrackWrap" data-gs="reveal">
+          <div class="process-rail" aria-hidden="true">
+            <div class="process-rail-fill" id="processRailFill"></div>
+          </div>
+
+          <div class="process-grid">
+            <button class="process-card is-active" type="button" data-step-idx="0" aria-pressed="true">
+              <div class="process-card-top">
+                <span class="process-num">01</span>
+                <span class="mono-label">Application</span>
+              </div>
+              <h3>Apply</h3>
+              <p>Submit your organisation profile—industry enterprise or public agency—alongside the mobility datasets you offer or seek.</p>
+              <span class="process-foot">Organisation · Dataset Scope</span>
+            </button>
+
+            <button class="process-card" type="button" data-step-idx="1" aria-pressed="false">
+              <div class="process-card-top">
+                <span class="process-num">02</span>
+                <span class="mono-label">Trust Check</span>
+              </div>
+              <h3>Verify</h3>
+              <p>Tecmotiv Solutions validates corporate identity and eligibility prior to admission, maintaining a strictly trusted perimeter.</p>
+              <span class="process-foot">Identity · Eligibility Gate</span>
+            </button>
+
+            <button class="process-card" type="button" data-step-idx="2" aria-pressed="false">
+              <div class="process-card-top">
+                <span class="process-num">03</span>
+                <span class="mono-label">Provisioning</span>
+              </div>
+              <h3>Connect</h3>
+              <p>Execute the participation agreement, obtain member credentials, and deploy your approved connector linked to enterprise or city systems.</p>
+              <span class="process-foot">Agreement · Connector Endpoint</span>
+            </button>
+
+            <button class="process-card" type="button" data-step-idx="3" aria-pressed="false">
+              <div class="process-card-top">
+                <span class="process-num">04</span>
+                <span class="mono-label">Operations</span>
+              </div>
+              <h3>Exchange</h3>
+              <p>Enter the member portal, consult the private catalogue, and exchange data directly between connectors under owner-defined rules.</p>
+              <span class="process-foot">Private Catalogue · Usage Policy</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         07. INTELLIGENCE LAYER — Data Sources -> IMDX -> Intelligence -> Decisions
+         ===================================================================== -->
+    <section class="intelligence-section" id="intelligence" aria-labelledby="intel-heading">
+      <div class="container">
+        <div class="section-header-split" data-gs="reveal">
+          <div>
+            <span class="section-eyebrow">Intelligence Layer</span>
+            <h2 class="section-headline" id="intel-heading">
+              Exchanging data is the start. <strong>Intelligence makes it useful.</strong>
+            </h2>
+          </div>
+          <p class="body-copy">
+            Analytics, AI models, dashboards, and APIs operate on top of IMDX—while Tecmotiv also engineers, hosts, and operates dedicated dataspaces for organisations needing custom infrastructure.
+          </p>
+        </div>
+
+        <div class="intel-console" id="intelConsole" data-gs="reveal">
+          <div class="intel-pipeline-nav" role="group" aria-label="Inspect intelligence pipeline stage">
+            <button class="intel-stage-btn is-active" type="button" data-intel-idx="0" aria-pressed="true">01 · Data Sources</button>
+            <button class="intel-stage-btn" type="button" data-intel-idx="1" aria-pressed="false">02 · IMDX Exchange</button>
+            <button class="intel-stage-btn" type="button" data-intel-idx="2" aria-pressed="false">03 · Intelligence</button>
+            <button class="intel-stage-btn" type="button" data-intel-idx="3" aria-pressed="false">04 · Decisions</button>
+          </div>
+
+          <div class="intel-canvas-grid">
+            <svg class="intel-svg" viewBox="0 0 680 260" role="img" aria-label="Pipeline diagram connecting Data Sources through IMDX Exchange and Analytics Intelligence into operational Decisions">
+              <path class="intel-flow-line is-active" data-link="0" d="M148 56 L194 114 M148 106 L194 126 M148 156 L194 142 M148 206 L194 156"/>
+              <path class="intel-flow-line" data-link="1" d="M332 132 L374 132"/>
+              <path class="intel-flow-line" data-link="2" d="M512 104 L548 64 M512 132 L548 132 M512 160 L548 198"/>
+
+              <!-- Stage 1 -->
+              <g data-stage-box="0">
+                <rect x="14" y="36" width="134" height="38" rx="6" fill="#25332C" stroke="#B7D83D" stroke-width="1.5"/>
+                <text x="81" y="59" text-anchor="middle" fill="#F6F6F2" font-family="IBM Plex Mono, monospace" font-size="11">ERP / PLM</text>
+                <rect x="14" y="86" width="134" height="38" rx="6" fill="#25332C" stroke="#B7D83D" stroke-width="1.5"/>
+                <text x="81" y="109" text-anchor="middle" fill="#F6F6F2" font-family="IBM Plex Mono, monospace" font-size="11">TELEMATICS</text>
+                <rect x="14" y="136" width="134" height="38" rx="6" fill="#25332C" stroke="#B7D83D" stroke-width="1.5"/>
+                <text x="81" y="159" text-anchor="middle" fill="#F6F6F2" font-family="IBM Plex Mono, monospace" font-size="11">EV CHARGING</text>
+                <rect x="14" y="186" width="134" height="38" rx="6" fill="#25332C" stroke="#B7D83D" stroke-width="1.5"/>
+                <text x="81" y="209" text-anchor="middle" fill="#F6F6F2" font-family="IBM Plex Mono, monospace" font-size="11">CITY SYSTEMS</text>
+              </g>
+
+              <!-- Stage 2 -->
+              <g data-stage-box="1">
+                <rect x="194" y="36" width="138" height="188" rx="8" fill="#1A1C1B" stroke="rgba(255,255,255,0.16)"/>
+                <text x="263" y="66" text-anchor="middle" fill="#B7D83D" font-family="IBM Plex Mono, monospace" font-size="9.5">IMDX EXCHANGE</text>
+                <text x="263" y="92" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700">Trust Gate</text>
+                <line x1="214" y1="108" x2="312" y2="108" stroke="rgba(255,255,255,0.12)"/>
+                <text x="263" y="132" text-anchor="middle" fill="#D4D8D2" font-family="Inter, sans-serif" font-size="10.5">Identity Verified</text>
+                <text x="263" y="154" text-anchor="middle" fill="#D4D8D2" font-family="Inter, sans-serif" font-size="10.5">Usage Policies</text>
+                <text x="263" y="176" text-anchor="middle" fill="#D4D8D2" font-family="Inter, sans-serif" font-size="10.5">Common Catalogue</text>
+                <text x="263" y="198" text-anchor="middle" fill="#D4D8D2" font-family="Inter, sans-serif" font-size="10.5">Connectors</text>
+              </g>
+
+              <!-- Stage 3 -->
+              <g data-stage-box="2">
+                <rect x="374" y="36" width="138" height="188" rx="8" fill="#1A1C1B" stroke="rgba(255,255,255,0.16)"/>
+                <text x="443" y="66" text-anchor="middle" fill="#B7D83D" font-family="IBM Plex Mono, monospace" font-size="9.5">INTELLIGENCE</text>
+                <rect x="388" y="80" width="110" height="56" rx="5" fill="#121413" stroke="rgba(255,255,255,0.12)"/>
+                <polyline points="396,126 414,118 434,121 456,99 472,105 488,91" fill="none" stroke="#B7D83D" stroke-width="2"/>
+                <circle cx="488" cy="91" r="3" fill="#B7D83D"/>
+                <text x="443" y="160" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700">Analytics &amp; AI</text>
+                <text x="443" y="182" text-anchor="middle" fill="#D4D8D2" font-family="Inter, sans-serif" font-size="10.5">Forecasting · Anomaly</text>
+                <text x="443" y="200" text-anchor="middle" fill="#D4D8D2" font-family="Inter, sans-serif" font-size="10.5">Optimisation · Scoring</text>
+              </g>
+
+              <!-- Stage 4 -->
+              <g data-stage-box="3">
+                <rect x="548" y="36" width="118" height="52" rx="6" fill="#1A1C1B" stroke="rgba(255,255,255,0.16)"/>
+                <text x="607" y="59" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700">Dashboards</text>
+                <text x="607" y="75" text-anchor="middle" fill="#D4D8D2" font-family="Inter, sans-serif" font-size="9.5">Operational Views</text>
+
+                <rect x="548" y="104" width="118" height="52" rx="6" fill="#1A1C1B" stroke="rgba(255,255,255,0.16)"/>
+                <text x="607" y="127" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700">Partner APIs</text>
+                <text x="607" y="143" text-anchor="middle" fill="#D4D8D2" font-family="Inter, sans-serif" font-size="9.5">Enterprise Integration</text>
+
+                <rect x="548" y="172" width="118" height="52" rx="6" fill="#1A1C1B" stroke="rgba(255,255,255,0.16)"/>
+                <text x="607" y="195" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700">Custom Platform</text>
+                <text x="607" y="211" text-anchor="middle" fill="#D4D8D2" font-family="Inter, sans-serif" font-size="9.5">Open-Source Build</text>
+              </g>
+            </svg>
+
+            <div class="intel-cards-col">
+              <div class="intel-detail-item">
+                <span>01 · Common Catalogue</span>
+                <h4>Semantic alignment across participants</h4>
+                <p>Common definitions allow datasets from OEMs, Tier-1 suppliers, charging operators, and municipalities to combine cleanly.</p>
+              </div>
+              <div class="intel-detail-item">
+                <span>02 · Analytics &amp; AI Models</span>
+                <h4>Forecasting, anomaly detection &amp; scoring</h4>
+                <p>Extract insight on governed datasets without exposing underlying raw enterprise sources.</p>
+              </div>
+              <div class="intel-detail-item">
+                <span>03 · Platform Engineering</span>
+                <h4>Dedicated dataspace builds by Tecmotiv</h4>
+                <p>Open-source architecture, identity onboarding, hosting, and managed operations for partner ecosystems.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         08. CINEMATIC BRAND TRANSITION — Dark Architectural Reveal
+         ===================================================================== -->
+    <section class="brand-transition-section" id="brand-transition" aria-label="IMDX Architectural Brand Transition">
+      <div class="brand-transition-media" aria-hidden="true">
+        <img
+          src="assets/images/app-urban-planning.jpg"
+          alt=""
+          width="1376"
+          height="768"
+          loading="lazy"
+        >
+        <div class="brand-transition-scrim"></div>
+      </div>
+
+      <div class="curtain-panels" aria-hidden="true">
+        <div class="curtain-leaf curtain-left" id="curtainLeft"></div>
+        <div class="curtain-leaf curtain-right" id="curtainRight"></div>
+      </div>
+
+      <div class="container brand-transition-inner" id="brandTransitionContent">
+        <div class="brand-crest-reveal" id="brandCrest">
+          <svg width="76" height="76" viewBox="0 0 76 76" fill="none" aria-hidden="true">
+            <rect x="4" y="4" width="68" height="68" rx="14" fill="#1A1C1B" stroke="rgba(199,204,196,0.35)" stroke-width="1.5"/>
+            <path d="M22 38H54M38 22V54" stroke="#F6F6F2" stroke-width="3.2" stroke-linecap="square"/>
+            <rect x="46" y="46" width="11" height="11" rx="2" fill="#B7D83D"/>
+          </svg>
+        </div>
+        <span class="transition-wordmark">IMDX</span>
+        <p class="transition-manifesto">
+          Built on open standards. Backed by Catena-X Association membership and World Trade Center networks.
+        </p>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         09. TRUST AND GOVERNANCE + CORE BENEFITS
+         ===================================================================== -->
+    <section class="governance-section" id="benefits" aria-labelledby="gov-heading">
+      <div class="container">
+        <div class="section-header-split" data-gs="reveal">
+          <div>
+            <span class="section-eyebrow">Trust, Governance &amp; Benefits</span>
+            <h2 class="section-headline" id="gov-heading">
+              Control stays with the data owner <strong>at every step.</strong>
+            </h2>
+          </div>
+          <p class="body-copy">
+            Verified corporate admission, policy enforcement inside connectors, and open interoperability deliver measurable value across industry and city ecosystems.
+          </p>
+        </div>
+
+        <!-- 3 Core Assignment Benefits -->
+        <div class="benefits-triptych" data-gs="reveal">
+          <article class="benefit-panel">
+            <img src="assets/icons/governance-lock.svg" alt="" width="36" height="36" aria-hidden="true">
+            <span class="mono-label">Benefit 01 · Governance</span>
+            <h3>Trusted &amp; governed data sharing</h3>
+            <p>Access is strictly restricted to verified members. Data owners set usage rules enforced inside approved connectors while catalogues stay private.</p>
+          </article>
+
+          <article class="benefit-panel">
+            <img src="assets/icons/interoperability.svg" alt="" width="36" height="36" aria-hidden="true">
+            <span class="mono-label">Benefit 02 · Standards</span>
+            <h3>Interoperability across connected systems</h3>
+            <p>Open standards, Catena-X model alignment, and common catalogue schemas link ERP, PLM, telematics, charging networks, and civic platforms.</p>
+          </article>
+
+          <article class="benefit-panel">
+            <img src="assets/icons/collaboration.svg" alt="" width="36" height="36" aria-hidden="true">
+            <span class="mono-label">Benefit 03 · Innovation</span>
+            <h3>Data-driven collaboration at scale</h3>
+            <p>Shared intelligence turns isolated datasets into coordinated outcomes—from Battery Passport readiness to urban EV infrastructure planning.</p>
+          </article>
+        </div>
+
+        <!-- Five Governance Pillars -->
+        <div class="gov-pillars-bar" data-gs="reveal">
+          <div class="gov-pill"><strong>Identity Verification</strong><span>Confirmed prior to admission</span></div>
+          <div class="gov-pill"><strong>Usage Rules</strong><span>Enforced directly by connectors</span></div>
+          <div class="gov-pill"><strong>Data-Owner Control</strong><span>No uncontrolled third-party copies</span></div>
+          <div class="gov-pill"><strong>Open Interoperability</strong><span>Catena-X &amp; B2B/B2G aligned</span></div>
+          <div class="gov-pill"><strong>Indian Market Execution</strong><span>Operated in Pune by Tecmotiv</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         10. MEMBERSHIP — Transparent Public vs. Member Boundary
+         ===================================================================== -->
+    <section class="membership-section" id="membership" aria-labelledby="membership-heading">
+      <div class="container">
+        <div class="section-header-split" data-gs="reveal">
+          <div>
+            <span class="section-eyebrow">Membership &amp; Access</span>
+            <h2 class="section-headline" id="membership-heading">
+              Open onboarding clarity. <strong>Members-only dataspace.</strong>
+            </h2>
+          </div>
+          <p class="body-copy">
+            Prospective members can review connector architecture and participation principles openly. Live catalogue definitions, bilateral agreements, and exchange logs remain restricted to verified members.
+          </p>
+        </div>
+
+        <div class="membership-layout" data-gs="reveal">
+          <div class="scope-card">
+            <div class="scope-tabs" role="tablist" aria-label="IMDX access scope">
+              <button class="scope-tab" role="tab" aria-selected="true" data-scope="public">Public Overview</button>
+              <button class="scope-tab" role="tab" aria-selected="false" data-scope="catalogue">Data Catalogue</button>
+              <button class="scope-tab" role="tab" aria-selected="false" data-scope="connectors">Connector Endpoints</button>
+              <button class="scope-tab" role="tab" aria-selected="false" data-scope="agreements">Usage Agreements</button>
+            </div>
+
+            <div class="scope-content" aria-live="polite">
+              <div class="scope-content-head">
+                <h3 id="scopeTitle">Publicly Accessible Documentation</h3>
+                <span class="mono-pill" id="scopeStatus">Open Access</span>
+              </div>
+              <p id="scopeDesc">
+                Open architecture overview detailing how IMDX verification works, connector trust principles, and sample participation terms prior to onboarding.
+              </p>
+              <ul class="scope-spec-list" id="scopeList">
+                <li><span>Connector Architecture Guide</span><span>Public Reference</span></li>
+                <li><span>Onboarding Stages</span><span>Apply · Verify · Connect · Exchange</span></li>
+                <li><span>Participation Agreement Structure</span><span>Sample Overview</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <aside class="membership-action-card">
+            <span class="mono-pill on-dark">Membership Process</span>
+            <h3>Five-step admission for enterprises &amp; public bodies</h3>
+            <ol class="mini-journey">
+              <li><span>01</span>Corporate or public-body application &amp; data scope</li>
+              <li><span>02</span>Verification by Tecmotiv Solutions Pvt. Ltd.</li>
+              <li><span>03</span>Participation agreement execution &amp; credentialing</li>
+              <li><span>04</span>Approved connector setup &amp; schema mapping</li>
+              <li><span>05</span>Governed private catalogue exchange under rules</li>
+            </ol>
+
+            <div class="portal-disclaimer">
+              <strong>Portal Note:</strong> This landing page does not simulate a member portal or backend session. Live authentication operates separately at <code>members.tecmotivsolutions.com</code>.
+            </div>
+
+            <div class="membership-cta-pair">
+              <a class="btn btn-lime" href="#contact" data-prefill-interest="IMDX Membership">
+                <span>Apply for Membership</span>
+                <span class="btn-arrow" aria-hidden="true">→</span>
+              </a>
+              <button class="btn btn-outline-light-sm" type="button" data-open-login>Access Policy Info</button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         11. FAQ — Accessible Animated Accordion
+         ===================================================================== -->
+    <section class="faq-section" id="faq" aria-labelledby="faq-heading">
+      <div class="container faq-grid">
+        <div class="faq-intro" data-gs="reveal">
+          <span class="section-eyebrow">FAQ</span>
+          <h2 class="section-headline" id="faq-heading">
+            Questions about <strong>IMDX &amp; Tecmotiv.</strong>
+          </h2>
+          <p class="body-copy">
+            Clear, verified answers regarding dataspace membership, data protection, regulatory support, and partnership execution.
+          </p>
+        </div>
+
+        <div class="faq-list" data-gs="reveal">
+          <div class="faq-item">
+            <h3>
+              <button class="faq-trigger" type="button" aria-expanded="true" aria-controls="faq-panel-1" id="faq-btn-1">
+                <span>What is IMDX and who can join?</span>
+                <span class="faq-plus" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
+              <p>IMDX is a data exchange for mobility. OEMs, suppliers, battery makers, mobility operators, cities, and public agencies can apply for membership. Each application is verified before access is granted.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-2" id="faq-btn-2">
+                <span>Why is the exchange limited to registered members?</span>
+                <span class="faq-plus" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" hidden>
+              <p>Members trade data under agreed usage rules. Limiting access to verified companies keeps data owners in control and keeps catalogue entries and connectors out of public view.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-3" id="faq-btn-3">
+                <span>What is Tecmotiv Solutions?</span>
+                <span class="faq-plus" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3" hidden>
+              <p>A strategic growth accelerator that helps global automotive and technology companies enter, scale, and win in the Indian market through execution-driven partnerships, and designs, builds, and operates IMDX.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-4" id="faq-btn-4">
+                <span>How are you different from consulting firms?</span>
+                <span class="faq-plus" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4" hidden>
+              <p>We drive execution: partnerships, pilot programmes, and deal closures with measurable commercial outcomes.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-5" id="faq-btn-5">
+                <span>How do you support market entry into India?</span>
+                <span class="faq-plus" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5" hidden>
+              <p>Market fit and OEM strategy, partner identification, PoC/MVP execution, RFQ/RFI and deal closure, then production and scale-up.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-6" id="faq-btn-6">
+                <span>Do you support regulatory compliance in India?</span>
+                <span class="faq-plus" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-6" role="region" aria-labelledby="faq-btn-6" hidden>
+              <p>Yes. We guide certifications, homologation, and regulatory processes for a smooth entry, alongside EU Battery Regulation (EU) 2023/1542 readiness through IMDX.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-7" id="faq-btn-7">
+                <span>How can we get started?</span>
+                <span class="faq-plus" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-7" role="region" aria-labelledby="faq-btn-7" hidden>
+              <p>Begin with a strategy consultation or IMDX membership inquiry to assess fit and define your roadmap using the contact form below.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         12. FINAL CTA & CONVERSATION
+         ===================================================================== -->
+    <section class="final-cta-section" id="contact" aria-labelledby="final-cta-heading">
+      <div class="container">
+        <div class="final-cta-banner" data-gs="reveal">
+          <span class="section-eyebrow on-dark" style="justify-self:center;">Join the Exchange</span>
+          <h2 class="final-headline" id="final-cta-heading">
+            Move India’s <strong>mobility ecosystem forward.</strong>
+          </h2>
+          <p class="final-subcopy">
+            Connect, collaborate and help shape the future of mobility data exchange.
+          </p>
+          <div class="final-cta-buttons">
+            <a class="btn btn-lime" href="#contactForm" data-prefill-interest="IMDX Membership" data-focus-form>
+              <span>Start a Conversation</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="btn btn-outline-hero" href="#membership">Review Membership</a>
+          </div>
+        </div>
+
+        <div class="contact-console" data-gs="reveal">
+          <div class="contact-meta">
+            <span class="section-eyebrow on-dark">Direct Channel</span>
+            <h3>Tecmotiv Solutions Pvt. Ltd.</h3>
+            <p>
+              Share your target datasets, EU Battery Passport compliance scope, or B2B / B2G mobility partnership objectives.
+            </p>
+            <dl class="contact-details-list">
+              <div>
+                <dt>Registered Office</dt>
+                <dd>Level 5, Symbyont Smart Spaces, Tech Park One, Yerawada, Pune 411 006, India</dd>
+              </div>
+              <div>
+                <dt>Email &amp; Web</dt>
+                <dd><a href="mailto:info@tecmotivsolutions.com">info@tecmotivsolutions.com</a> · <a href="https://www.tecmotivsolutions.com" target="_blank" rel="noopener">www.tecmotivsolutions.com</a></dd>
+              </div>
+              <div>
+                <dt>Corporate Identification</dt>
+                <dd>CIN U74909PN2023PTC22209</dd>
+              </div>
+            </dl>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-field">
+              <label for="contactName">Full Name *</label>
+              <input id="contactName" name="name" type="text" autocomplete="name" required>
+              <span class="form-error" id="errName" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="contactCompany">Company / Organisation *</label>
+              <input id="contactCompany" name="company" type="text" autocomplete="organization" required>
+              <span class="form-error" id="errCompany" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="contactEmail">Work Email *</label>
+              <input id="contactEmail" name="email" type="email" autocomplete="email" required>
+              <span class="form-error" id="errEmail" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="contactCountry">Country / HQ *</label>
+              <input id="contactCountry" name="country" type="text" required>
+              <span class="form-error" id="errCountry" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="contactRole">Organisation Type</label>
+              <select id="contactRole" name="role">
+                <option value="B2B enterprise">B2B company (OEM, Supplier, Battery, Energy, Tech)</option>
+                <option value="Government or public body">Government or public body (B2G)</option>
+                <option value="Urban or transport planner">Urban / transport authority</option>
+                <option value="IMDX applicant">IMDX membership applicant</option>
+                <option value="Research / Other">Research institution / Other</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="contactInterest">Area of Interest</label>
+              <select id="contactInterest" name="interest">
+                <option value="IMDX Membership">IMDX Membership</option>
+                <option value="Battery Passport Readiness">Battery Passport Readiness</option>
+                <option value="Urban &amp; Transport Planning">Urban &amp; Transport Planning</option>
+                <option value="Intelligence Layer / Platform Build">Intelligence Layer / Platform Build</option>
+                <option value="B2B / B2G Partnership">B2B / B2G Partnership</option>
+                <option value="India Market Entry">India Market Entry</option>
+              </select>
+            </div>
+
+            <div class="form-field full-span">
+              <label for="contactObjective">Your Objective</label>
+              <textarea id="contactObjective" name="objective" placeholder="Outline your data scope, regulatory timeline, or collaboration inquiry."></textarea>
+            </div>
+
+            <div class="contact-form-foot full-span">
+              <button class="btn btn-lime" type="submit">
+                <span>Submit Inquiry</span>
+                <span class="btn-arrow" aria-hidden="true">→</span>
+              </button>
+              <span class="form-caption">Client-side validation demonstration · Not transmitted to a server</span>
+            </div>
+
+            <p class="status-message full-span" id="contactFormStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =======================================================================
+       13. FOOTER
+       ======================================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-lockup" href="#overview">
+            <svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <rect x="2" y="2" width="24" height="24" rx="5" fill="#121413"/>
+              <path d="M8 14H20M14 8V20" stroke="#F6F6F2" stroke-width="2"/>
+              <rect x="17" y="17" width="4.5" height="4.5" rx="1" fill="#B7D83D"/>
+            </svg>
+            <span class="brand-text dark">IMDX<span class="lime-dot">.</span></span>
+          </a>
+          <p class="footer-tagline">
+            India Mobility Data Exchange — Building Solutions, Empowering Growth. Operated by Tecmotiv Solutions Pvt. Ltd., Pune, India.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <ul>
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#about">About IMDX</a></li>
+            <li><a href="#ecosystem">India Ecosystem</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#intelligence">Intelligence Layer</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Applications</h4>
+          <ul>
+            <li><a href="#applications" data-focus-app="0">Battery Passport</a></li>
+            <li><a href="#applications" data-focus-app="1">Urban Planning</a></li>
+            <li><a href="#applications" data-focus-app="2">Urban Transport Planning</a></li>
+            <li><a href="#connected-experience">Connected Experience</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Membership</h4>
+          <ul>
+            <li><a href="#benefits">Trust &amp; Governance</a></li>
+            <li><a href="#membership">Access Scope</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact" data-prefill-interest="IMDX Membership">Apply for Membership</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Tecmotiv Solutions</h4>
+          <ul>
+            <li><a href="mailto:info@tecmotivsolutions.com">info@tecmotivsolutions.com</a></li>
+            <li><a href="https://www.tecmotivsolutions.com" target="_blank" rel="noopener">www.tecmotivsolutions.com</a></li>
+            <li><a href="https://www.linkedin.com/company/tecmotiv-solutions-pvt-ltd/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://www.youtube.com/channel/UCb_0axg2SuwiGu0Brn3Pdzw" target="_blank" rel="noopener">YouTube</a></li>
+            <li><a href="https://x.com/TecmotivIndia" target="_blank" rel="noopener">X / Twitter</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-legal">
+        <span>© 2026 Tecmotiv Solutions Pvt. Ltd. · CIN U74909PN2023PTC22209 · Tech Park One, Yerawada, Pune 411 006, India</span>
+        <span>Catena-X Association Member · World Trade Center Partnership</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Member Access Governance Modal -->
+  <dialog class="imdx-dialog" id="loginDialog" aria-labelledby="loginDialogTitle">
+    <div class="dialog-head">
+      <strong>IMDX Member Access Policy</strong>
+      <button class="dialog-close" id="closeLoginDialog" type="button">Close</button>
+    </div>
+    <div class="dialog-body">
+      <h3 id="loginDialogTitle">Members-Only Authentication</h3>
+      <p>
+        IMDX data catalogues, connector endpoints, usage contracts, and audit logs are strictly restricted to verified member organisations via <code>members.tecmotivsolutions.com</code>.
+      </p>
+      <p>
+        This website does not host a live portal backend. Use the membership inquiry form below to begin verification with Tecmotiv Solutions.
+      </p>
+      <div class="dialog-actions">
+        <a class="btn btn-dark" href="#contact" data-close-on-nav data-prefill-interest="IMDX Membership">Apply for Membership</a>
+        <button class="btn btn-outline-dark" id="dialogDismissBtn" type="button">Return to Page</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="js/vendor/gsap.min.js"></script>
+  <script src="js/vendor/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
