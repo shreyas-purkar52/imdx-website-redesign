@@ -755,50 +755,65 @@ h4 {
   flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
-  gap: 16px;
+  gap: 14px 24px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(246, 246, 242, 0.12);
 }
 
-.scroll-indicator {
+.hero-bottom-anchors {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 18px;
+}
+
+.hero-anchor-pill {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   font-family: var(--font-mono);
   font-size: 0.7rem;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--ink-muted-light);
 }
 
-.scroll-mouse {
-  width: 20px;
-  height: 32px;
-  border-radius: 999px;
-  border: 1.5px solid rgba(246, 246, 242, 0.45);
-  display: flex;
-  justify-content: center;
-  padding-top: 6px;
-}
-
-.scroll-wheel {
-  width: 3px;
-  height: 7px;
-  border-radius: 2px;
+.anchor-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
   background-color: var(--lime);
-  animation: scrollDrop 1.8s var(--ease-quart) infinite;
 }
 
-@keyframes scrollDrop {
-  0% { transform: translateY(0); opacity: 1; }
-  70% { transform: translateY(11px); opacity: 0.15; }
-  100% { transform: translateY(0); opacity: 0; }
-}
-
-.hero-media-note {
-  display: inline-flex;
+.hero-bottom-controls {
+  display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 10px;
-  font-size: 0.76rem;
-  color: rgba(246, 246, 242, 0.68);
+}
+
+.hero-quick-apps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.hero-app-chip {
+  padding: 6px 11px;
+  border-radius: 999px;
+  border: 1px solid rgba(246, 246, 242, 0.2);
+  background-color: rgba(18, 20, 19, 0.56);
+  backdrop-filter: blur(8px);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--warm-white);
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.hero-app-chip:hover {
+  background-color: var(--lime);
+  border-color: var(--lime);
+  color: var(--charcoal);
 }
 
 /* ==========================================================================
@@ -2223,11 +2238,15 @@ h4 {
 
 @media (max-width: 768px) {
   .hero-bottom-bar {
-    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
   }
 
-  .hero-media-note {
-    display: none;
+  .hero-bottom-anchors,
+  .hero-bottom-controls,
+  .hero-quick-apps {
+    justify-content: center;
   }
 
   .cinema-canvas-wrap {
@@ -2291,7 +2310,6 @@ h4 {
 
   .hero-poster-img,
   .pulse-dot,
-  .scroll-wheel,
   .eco-flow-path.is-active,
   .intel-flow-line.is-active {
     animation: none !important;
@@ -2300,6 +2318,7 @@ h4 {
   .btn,
   .btn-arrow,
   .nav-links a::after,
+  .hero-app-chip,
   .app-slide-media img,
   .process-rail-fill,
   .faq-plus::before,

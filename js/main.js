@@ -87,9 +87,8 @@
      ------------------------------------------------------------------------ */
   var heroMediaLayer = $("#heroMediaLayer");
   var heroVideo = $("#heroVideo");
-  var heroMediaModeText = $("#heroMediaModeText");
 
-  function setHeroVideoFallback(modeLabel) {
+  function setHeroVideoFallback() {
     if (heroMediaLayer) {
       heroMediaLayer.classList.remove("has-video");
       heroMediaLayer.classList.add("is-video-fallback");
@@ -99,21 +98,17 @@
         heroVideo.pause();
       } catch (err) {}
     }
-    if (heroMediaModeText && modeLabel) {
-      heroMediaModeText.textContent = modeLabel;
-    }
   }
 
   function activateHeroVideo() {
     if (!heroMediaLayer || !heroVideo) return;
     heroMediaLayer.classList.add("has-video");
     heroMediaLayer.classList.remove("is-video-fallback");
-    if (heroMediaModeText) heroMediaModeText.textContent = "Automotive Manufacturing · Loop";
   }
 
   if (heroMediaLayer && heroVideo) {
     if (prefersReduced) {
-      setHeroVideoFallback("Reduced Motion · Static Poster Frame");
+      setHeroVideoFallback();
     } else {
       heroMediaLayer.classList.add("is-video-fallback");
 
@@ -125,29 +120,18 @@
         if (heroVideo.readyState >= 2) activateHeroVideo();
       });
 
-      heroVideo.addEventListener("canplay", function () {
-        activateHeroVideo();
-      });
-
-      heroVideo.addEventListener("playing", function () {
-        activateHeroVideo();
-      });
+      heroVideo.addEventListener("canplay", activateHeroVideo);
+      heroVideo.addEventListener("playing", activateHeroVideo);
 
       $$("source", heroVideo).forEach(function (src) {
-        src.addEventListener("error", function () {
-          setHeroVideoFallback("Poster Backdrop Active");
-        });
+        src.addEventListener("error", setHeroVideoFallback);
       });
 
-      heroVideo.addEventListener("error", function () {
-        setHeroVideoFallback("Poster Backdrop Active");
-      });
+      heroVideo.addEventListener("error", setHeroVideoFallback);
 
       var playAttempt = heroVideo.play();
       if (playAttempt && typeof playAttempt.catch === "function") {
-        playAttempt.catch(function () {
-          setHeroVideoFallback("Poster Backdrop Active · Autoplay Blocked");
-        });
+        playAttempt.catch(setHeroVideoFallback);
       }
     }
   }
