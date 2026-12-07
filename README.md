@@ -76,7 +76,10 @@ imdx-website-redesign/
 │       └── ScrollTrigger.min.js
 ├── assets/
 │   ├── icons/
+│   │   ├── apple-touch-icon.png
 │   │   ├── collaboration.svg
+│   │   ├── favicon-32x32.png
+│   │   ├── favicon.svg
 │   │   ├── governance-lock.svg
 │   │   ├── imdx-mark.svg
 │   │   └── interoperability.svg
